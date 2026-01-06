@@ -1,0 +1,13 @@
+# Generated files
+target/
+
+# IDE
+.idea/
+*.iml
+
+# OS
+.DS_Store
+
+# Environment
+.env
+
